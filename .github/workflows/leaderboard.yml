@@ -13,10 +13,20 @@ on:
 # Damit die Jobs am Ende per "git push" ins Repo schreiben duerfen.
 permissions:
   contents: write
+  actions: write   # noetig, damit sich der Workflow am Ende selbst neu startet
+
+# Immer nur EIN Lauf gleichzeitig. Startet der Cron, waehrend noch einer
+# laeuft, wartet der neue, statt abgebrochen zu werden.
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
 
 jobs:
   update-leaderboard:
     runs-on: ubuntu-latest
+    # Sicherheitsgrenze unter dem GitHub-Maximum von 6h, damit der Job nicht
+    # hart abgeschossen wird (Skript beendet sich selbst nach ca. 4h50).
+    timeout-minutes: 350
 
     strategy:
       # fail-fast: false -> wenn z.B. "atomic" mal fehlschlaegt (Rate
@@ -34,15 +44,6 @@ jobs:
           - classical
           - ultraBullet
           
-
-    # Eigene Concurrency-Gruppe PRO Modus: dadurch laufen z.B. "blitz" und
-    # "rapid" parallel zueinander (keine gegenseitige Blockade), aber falls
-    # zwei "blitz"-Laeufe sich zeitlich ueberschneiden (z.B. manueller Start
-    # waehrend der Cron laeuft), werden die serialisiert statt sich beim
-    # Commit/Push gegenseitig in die Quere zu kommen.
-    concurrency:
-      group: leaderboard-${{ matrix.perf_type }}
-      cancel-in-progress: false
 
     steps:
       - name: Repo auschecken
@@ -106,7 +107,19 @@ jobs:
           if git diff --staged --quiet; then
             echo "Keine Änderungen - nichts zu committen."
           else
-            git pull --rebase
             git commit -m "Update ${{ matrix.perf_type }}-Leaderboard (final) [skip ci]"
+            git pull --rebase
             git push
           fi
+
+  # Startet nach dem Ende aller Modi sofort den naechsten Lauf, damit die
+  # Laeufe direkt hintereinander weitergehen (auch wenn ein Modus fehlschlug).
+  restart:
+    needs: update-leaderboard
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Naechsten Lauf starten
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run "${{ github.workflow }}" --repo "${{ github.repository }}" --ref main
