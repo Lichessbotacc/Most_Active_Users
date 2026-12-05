@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "darkoncrack": 0,
+    "dmb007": 10,
+    "gloria1959": 1,
+    "mysterycard121": 0,
+    "scarfire": 0,
+    "tapanis": 0
+  },
+  "last_checked": {
+    "darkoncrack": "2026-12-05T01:55:14.650700+00:00",
+    "dmb007": "2026-12-05T01:55:16.930037+00:00",
+    "gloria1959": "2026-12-05T01:55:19.583375+00:00",
+    "mysterycard121": "2026-12-05T01:55:22.591912+00:00",
+    "scarfire": "2026-12-05T01:55:25.546753+00:00",
+    "tapanis": "2026-12-05T01:55:28.586845+00:00"
+  },
+  "ranking": [
+    {
+      "games": 10,
+      "profile": "https://lichess.org/@/dmb007",
+      "rank": 1,
+      "rating": 1512,
+      "source": "Turnier",
+      "username": "dmb007"
+    },
+    {
+      "games": 1,
+      "profile": "https://lichess.org/@/gloria1959",
+      "rank": 2,
+      "rating": 1929,
+      "source": "Turnier",
+      "username": "gloria1959"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/darkoncrack",
+      "rank": 3,
+      "rating": 2230,
+      "source": "Turnier",
+      "username": "darkoncrack"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/mysterycard121",
+      "rank": 4,
+      "rating": 2056,
+      "source": "Turnier",
+      "username": "mysterycard121"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/scarfire",
+      "rank": 5,
+      "rating": 1991,
+      "source": "Turnier",
+      "username": "scarfire"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/tapanis",
+      "rank": 6,
+      "rating": 2000,
+      "source": "Turnier",
+      "username": "tapanis"
+    }
+  ],
+  "updated_at": "2026-12-05T01:55:28.588693+00:00"
+}
