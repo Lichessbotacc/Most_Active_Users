@@ -373,7 +373,7 @@ PHASE_SLICE_SECONDS = float(os.environ.get("PHASE_SLICE_SECONDS", "1800"))
 # ODER ein kuerzeres timeout-minutes setzt, MAX_TOTAL_RUNTIME_SECONDS
 # entsprechend anpassen (z.B. per Repo-Variable/Secret ueberschreiben),
 # sonst wird der Job vom Runner abgewuergt statt sauber zu speichern.
-MAX_TOTAL_RUNTIME_SECONDS = float(os.environ.get("MAX_TOTAL_RUNTIME_SECONDS", "19800"))
+MAX_TOTAL_RUNTIME_SECONDS = float(os.environ.get("MAX_TOTAL_RUNTIME_SECONDS", "17400"))
 
 # --- Herkunfts-Label (wo ein Spieler zuerst gefunden wurde) --------------
 SOURCE_LABELS = {
@@ -1717,7 +1717,8 @@ def main() -> None:
             # rate-limited) das restliche Budget aufbrauchen koennten.
             if not crawl_done:
                 print(f"  -- Runde {round_num}: Lobby-Crawl --")
-                deadline = time.time() + PHASE_SLICE_SECONDS
+                deadline = min(time.time() + PHASE_SLICE_SECONDS,
+                               loop_start + MAX_TOTAL_RUNTIME_SECONDS)
                 new_from_crawl, seeds_processed = process_crawl_slice(
                     pool, updated_this_run, counts, last_checked, source_map,
                     since_ms, leaderboard, overall_stats, deadline, player_info,
@@ -1733,7 +1734,9 @@ def main() -> None:
 
             if not tournaments_done:
                 print(f"  -- Runde {round_num}: Turniere ({len(remaining_tournaments)} offen) --")
-                deadline = time.time() + PHASE_SLICE_SECONDS
+                deadline = min(time.time() + PHASE_SLICE_SECONDS,
+                               loop_start + MAX_TOTAL_RUNTIME_SECONDS)
+                pool_before = len(pool)
                 remaining_tournaments = process_tournament_slice(
                     remaining_tournaments, pool, known_tournaments, updated_this_run,
                     counts, last_checked, source_map, since_ms, leaderboard,
@@ -1742,6 +1745,15 @@ def main() -> None:
                 if not remaining_tournaments:
                     tournaments_done = True
                     print("  Alle Turniere abgearbeitet - Phase 'Turniere' ist fuer diesen Lauf beendet.")
+                # FIX: Bei leerem Start gab es anfangs keine Crawl-Seeds, der
+                # Lobby-Crawl wurde dann fuer den ganzen Lauf abgeschaltet.
+                # Haben die Turniere neue Spieler gebracht, Crawl wieder
+                # aktivieren und Queue ggf. jetzt erst animpfen.
+                if crawl_done and len(pool) > pool_before:
+                    save_json_set(KNOWN_PLAYERS_FILE, pool)
+                    bootstrap_crawl_queue_if_empty(pool)
+                    crawl_done = False
+                    print("  Neue Spieler aus Turnieren - Lobby-Crawl wird wieder aktiviert.")
 
         if hit_time_cap:
             print(f"  Gesamt-Zeitbudget ({MAX_TOTAL_RUNTIME_SECONDS:.0f}s) erreicht - "
