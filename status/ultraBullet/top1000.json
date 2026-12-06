@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:37:37.719511+00:00",
+  "updated_at": "2026-12-06T01:49:32.238446+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -84,19 +84,19 @@
     },
     {
       "rank": 11,
-      "username": "sinrevancha",
-      "games": 1348,
-      "rating": 1470,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/sinrevancha"
-    },
-    {
-      "rank": 12,
       "username": "lucasx-lhs",
       "games": 1344,
       "rating": 2123,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/lucasx-lhs"
+    },
+    {
+      "rank": 12,
+      "username": "sinrevancha",
+      "games": 1335,
+      "rating": 1470,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/sinrevancha"
     },
     {
       "rank": 13,
@@ -196,6 +196,14 @@
     },
     {
       "rank": 25,
+      "username": "starryknights",
+      "games": 1001,
+      "rating": 1337,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/starryknights"
+    },
+    {
+      "rank": 26,
       "username": "filmer75",
       "games": 989,
       "rating": 2099,
@@ -203,20 +211,12 @@
       "profile": "https://lichess.org/@/filmer75"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "username": "ksayanz",
       "games": 987,
       "rating": null,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/ksayanz"
-    },
-    {
-      "rank": 27,
-      "username": "starryknights",
-      "games": 985,
-      "rating": 1337,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/starryknights"
     },
     {
       "rank": 28,
@@ -396,14 +396,6 @@
     },
     {
       "rank": 50,
-      "username": "philippe640719",
-      "games": 789,
-      "rating": 1275,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/philippe640719"
-    },
-    {
-      "rank": 51,
       "username": "baboon97",
       "games": 787,
       "rating": 1722,
@@ -411,7 +403,7 @@
       "profile": "https://lichess.org/@/baboon97"
     },
     {
-      "rank": 52,
+      "rank": 51,
       "username": "nahriswhelington",
       "games": 786,
       "rating": 1671,
@@ -419,7 +411,7 @@
       "profile": "https://lichess.org/@/nahriswhelington"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "username": "tacticalchipmunk",
       "games": 779,
       "rating": 1929,
@@ -427,12 +419,20 @@
       "profile": "https://lichess.org/@/tacticalchipmunk"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "username": "zerkout",
       "games": 778,
       "rating": 2311,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/zerkout"
+    },
+    {
+      "rank": 54,
+      "username": "philippe640719",
+      "games": 772,
+      "rating": 1275,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/philippe640719"
     },
     {
       "rank": 55,
