@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:50:43.835989+00:00",
+  "updated_at": "2026-12-06T08:01:05.716159+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -7980,6 +7980,14 @@
     },
     {
       "rank": 998,
+      "username": "tjfalzone",
+      "games": 311,
+      "rating": 2071,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/tjfalzone"
+    },
+    {
+      "rank": 999,
       "username": "ejvaz",
       "games": 310,
       "rating": 1885,
@@ -7987,20 +7995,12 @@
       "profile": "https://lichess.org/@/ejvaz"
     },
     {
-      "rank": 999,
+      "rank": 1000,
       "username": "ironmanonline",
       "games": 310,
       "rating": 1910,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/ironmanonline"
-    },
-    {
-      "rank": 1000,
-      "username": "sygwild",
-      "games": 310,
-      "rating": 1825,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/sygwild"
     }
   ]
 }
