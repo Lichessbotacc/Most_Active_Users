@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:45:39.112612+00:00",
+  "updated_at": "2026-12-06T02:58:25.863278+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -68,14 +68,6 @@
     },
     {
       "rank": 9,
-      "username": "romanticguy",
-      "games": 1381,
-      "rating": 2043,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/romanticguy"
-    },
-    {
-      "rank": 10,
       "username": "lucasx-lhs",
       "games": 1370,
       "rating": 2123,
@@ -83,7 +75,7 @@
       "profile": "https://lichess.org/@/lucasx-lhs"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "username": "leeuw7",
       "games": 1360,
       "rating": 1453,
@@ -91,12 +83,20 @@
       "profile": "https://lichess.org/@/leeuw7"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "username": "sinrevancha",
       "games": 1335,
       "rating": 1470,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/sinrevancha"
+    },
+    {
+      "rank": 12,
+      "username": "romanticguy",
+      "games": 1266,
+      "rating": 2043,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/romanticguy"
     },
     {
       "rank": 13,
@@ -188,14 +188,6 @@
     },
     {
       "rank": 24,
-      "username": "i-detest-pawns",
-      "games": 1032,
-      "rating": 2058,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/i-detest-pawns"
-    },
-    {
-      "rank": 25,
       "username": "starryknights",
       "games": 1001,
       "rating": 1337,
@@ -203,7 +195,7 @@
       "profile": "https://lichess.org/@/starryknights"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "username": "filmer75",
       "games": 989,
       "rating": 2099,
@@ -211,12 +203,20 @@
       "profile": "https://lichess.org/@/filmer75"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "username": "ksayanz",
       "games": 987,
       "rating": null,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/ksayanz"
+    },
+    {
+      "rank": 27,
+      "username": "i-detest-pawns",
+      "games": 971,
+      "rating": 2058,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/i-detest-pawns"
     },
     {
       "rank": 28,
@@ -428,19 +428,19 @@
     },
     {
       "rank": 54,
+      "username": "secantfx",
+      "games": 775,
+      "rating": 1754,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/secantfx"
+    },
+    {
+      "rank": 55,
       "username": "philippe640719",
       "games": 772,
       "rating": 1275,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/philippe640719"
-    },
-    {
-      "rank": 55,
-      "username": "secantfx",
-      "games": 765,
-      "rating": 1754,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/secantfx"
     },
     {
       "rank": 56,
@@ -556,6 +556,14 @@
     },
     {
       "rank": 70,
+      "username": "gmud",
+      "games": 667,
+      "rating": 1621,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/gmud"
+    },
+    {
+      "rank": 71,
       "username": "piklpik",
       "games": 665,
       "rating": 1960,
@@ -563,7 +571,7 @@
       "profile": "https://lichess.org/@/piklpik"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "username": "bulletdax1470",
       "games": 663,
       "rating": null,
@@ -571,20 +579,12 @@
       "profile": "https://lichess.org/@/bulletdax1470"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "username": "lnaveran",
       "games": 663,
       "rating": 1572,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/lnaveran"
-    },
-    {
-      "rank": 73,
-      "username": "gmud",
-      "games": 661,
-      "rating": 1621,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/gmud"
     },
     {
       "rank": 74,
