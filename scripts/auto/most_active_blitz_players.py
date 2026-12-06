@@ -234,11 +234,18 @@ def swiss_matches_perf_type(row: dict) -> bool:
     return classify_clock_seconds(total) == PERF_TYPE
 
 
-EXTRA_TEAM_IDS = [
-     "darkonblitz-dob",
-     "darkonteams",
-     "--elite-chess-players-union--"
-]
+# NUR LOBBY: Teams und Turniere werden nicht mehr durchsucht.
+EXTRA_TEAM_IDS = []
+
+# Start-Spieler fuer den Crawl, falls der Pool komplett leer ist
+# (kommagetrennt, z.B. CRAWL_START_SEEDS="name1,name2"). Ist auch das leer,
+# werden die aktuell auf Lichess TV spielenden Spieler als Start genommen.
+CRAWL_START_SEEDS = [s.strip().lower() for s in
+                     os.environ.get("CRAWL_START_SEEDS", "").split(",") if s.strip()]
+
+# Bei jedem Lauf startet der Crawl bei einem zufaelligen Spieler aus dem
+# eigenen Top-1000-Ranking (siehe start_crawl_from_top()).
+FORCED_FIRST_SEED = None
 
 SINCE_DAYS = 7
 MAX_GAMES_PER_QUERY = 10000
@@ -1028,6 +1035,9 @@ def get_recent_opponents(username: str, limit: int) -> set:
     try:
         _throttle_games_export()
         for game in fetch_ndjson(url):
+            # NUR LOBBY: Partien aus Arena- oder Swiss-Turnieren ueberspringen.
+            if game.get("tournament") or game.get("swiss"):
+                continue
             players = game.get("players", {})
             for color in ("white", "black"):
                 side = players.get(color, {})
@@ -1180,7 +1190,27 @@ def bootstrap_crawl_queue_if_empty(pool: set) -> None:
     Seeds hat und nicht leerlaeuft."""
     queue = load_json_list(CRAWL_QUEUE_FILE)
     known_crawled = load_json_dict(KNOWN_CRAWLED_FILE)
-    if queue or known_crawled or not pool:
+    if queue or known_crawled:
+        return
+    if not pool:
+        # NUR LOBBY: ohne Turniere gibt es keine andere Quelle - Startspieler
+        # aus CRAWL_START_SEEDS oder Lichess TV holen.
+        seeds = list(CRAWL_START_SEEDS)
+        if not seeds:
+            try:
+                for ch in fetch_json(f"{BASE_URL}/api/tv/channels").values():
+                    user = ch.get("user", {}) if isinstance(ch, dict) else {}
+                    name = user.get("name") or user.get("id")
+                    if name:
+                        seeds.append(name.lower())
+            except (urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as exc:
+                print(f"  [WARNUNG] Lichess-TV-Startspieler nicht ladbar: {exc}")
+        seeds = sorted(set(seeds))
+        if seeds:
+            print(f"  [CRAWL-BOOTSTRAP] Pool leer - starte Lobby-Crawl mit: {seeds}")
+            pool |= set(seeds)
+            save_json_set(KNOWN_PLAYERS_FILE, pool)
+            save_json_list(CRAWL_QUEUE_FILE, seeds)
         return
     sample = list(pool)
     random.shuffle(sample)
@@ -1188,6 +1218,23 @@ def bootstrap_crawl_queue_if_empty(pool: set) -> None:
     print(f"  [CRAWL-BOOTSTRAP] Queue und gecrawlte Spieler waren leer - "
           f"impfe Crawl-Queue mit {len(sample)} zufaelligen Spielern aus dem Pool an.")
     save_json_list(CRAWL_QUEUE_FILE, sample)
+
+
+def start_crawl_from_top(counts: dict, player_info: dict) -> None:
+    """Waehlt einen zufaelligen Spieler aus dem aktuellen Top-1000-Ranking
+    (meiste Partien) und setzt ihn als allerersten Crawl-Seed dieses Laufs."""
+    top = [name for name, cnt in sorted(counts.items(), key=lambda kv: -kv[1])
+           if not player_info.get(name, {}).get("bot")
+           and not player_info.get(name, {}).get("banned")][:TOP_N]
+    if not top:
+        print("  [START] Top-1000-Ranking noch leer - Crawl startet normal aus der Queue.")
+        return
+    pick = random.choice(top)
+    global FORCED_FIRST_SEED
+    FORCED_FIRST_SEED = pick
+    rank = top.index(pick) + 1
+    print(f"  [START] Crawl startet bei zufaelligem Top-{len(top)}-Spieler "
+          f"'{pick}' (Rang {rank}, {counts[pick]} Partien).")
 
 
 def inject_diverse_crawl_seeds(source_map: dict, player_info: dict, pool: set,
@@ -1293,6 +1340,13 @@ def run_snowball_crawl_round(pool: set, updated_this_run: set, counts: dict, las
     direction_state = load_crawl_direction_state()
 
     seeds, remaining_queue = pick_crawl_seeds(queue, known_crawled, pool, player_info, direction_state)
+    global FORCED_FIRST_SEED
+    if FORCED_FIRST_SEED:
+        if FORCED_FIRST_SEED in seeds:
+            seeds.remove(FORCED_FIRST_SEED)
+        remaining_queue = [q for q in remaining_queue if q != FORCED_FIRST_SEED]
+        seeds = [FORCED_FIRST_SEED] + seeds[:CRAWL_SEED_COUNT - 1]
+        FORCED_FIRST_SEED = None
     if not seeds:
         return set(), 0
 
@@ -1681,25 +1735,13 @@ def main() -> None:
     try:
         # --- Bootstrap: Crawl-Queue animpfen, falls noch nie gecrawlt -----
         bootstrap_crawl_queue_if_empty(pool)
+        start_crawl_from_top(counts, player_info)
 
-        # --- Lobby-Crawl & Turniere im Wechsel, CRAWL ZUERST --------------
-        print_section("Lobby-Crawl & Turniere (abwechselnd, Crawl hat Prioritaet)")
+        # --- NUR LOBBY-CRAWL (keine Teams, keine Turniere) -----------------
+        print_section("Lobby-Crawl (Teams und Turniere deaktiviert)")
 
-        tournament_sources = list(get_visible_blitz_tournament_ids())
-        for team_id in EXTRA_TEAM_IDS:
-            print(f"  -> Turnierhistorie von Team '{team_id}'...")
-            team_tournaments = get_team_tournament_ids(team_id.lower())
-            print(f"     {len(team_tournaments)} {PERF_TYPE}-Turnier(e) gefunden.")
-            tournament_sources.extend(team_tournaments)
-
-        remaining_tournaments = [(tid, kind) for tid, kind in tournament_sources
-                                  if tid not in known_tournaments]
-        print_stat("Turniere insgesamt gesehen", len(tournament_sources))
-        print_stat("Davon bereits verarbeitet (uebersprungen)",
-                    len(tournament_sources) - len(remaining_tournaments))
-        print_stat("Davon neu zu verarbeiten", len(remaining_tournaments))
-
-        tournaments_done = not remaining_tournaments
+        remaining_tournaments = []
+        tournaments_done = True
         crawl_done = False
         loop_start = time.time()
         round_num = 0
