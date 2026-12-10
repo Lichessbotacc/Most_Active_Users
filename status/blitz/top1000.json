@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:59:58.334709+00:00",
+  "updated_at": "2026-12-10T10:10:08.776887+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -340,6 +340,14 @@
     },
     {
       "rank": 43,
+      "username": "mantsia14",
+      "games": 691,
+      "rating": 2257,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/mantsia14"
+    },
+    {
+      "rank": 44,
       "username": "bob90",
       "games": 690,
       "rating": 1561,
@@ -347,7 +355,7 @@
       "profile": "https://lichess.org/@/bob90"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "username": "springerf3",
       "games": 689,
       "rating": 2248,
@@ -355,7 +363,7 @@
       "profile": "https://lichess.org/@/springerf3"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "username": "mikailtal1234",
       "games": 674,
       "rating": 2202,
@@ -363,7 +371,7 @@
       "profile": "https://lichess.org/@/mikailtal1234"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "username": "rexat5757",
       "games": 668,
       "rating": 1284,
@@ -371,7 +379,7 @@
       "profile": "https://lichess.org/@/rexat5757"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "username": "talwar1982",
       "games": 668,
       "rating": 1150,
@@ -379,7 +387,7 @@
       "profile": "https://lichess.org/@/talwar1982"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "username": "dzivar",
       "games": 665,
       "rating": 1910,
@@ -387,7 +395,7 @@
       "profile": "https://lichess.org/@/dzivar"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "username": "rafaelaquino",
       "games": 664,
       "rating": 1749,
@@ -395,7 +403,7 @@
       "profile": "https://lichess.org/@/rafaelaquino"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "username": "sophia189",
       "games": 663,
       "rating": 1423,
@@ -403,7 +411,7 @@
       "profile": "https://lichess.org/@/sophia189"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "username": "dragongrey",
       "games": 661,
       "rating": 1878,
@@ -411,7 +419,7 @@
       "profile": "https://lichess.org/@/dragongrey"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "username": "prokurorpro",
       "games": 661,
       "rating": 2291,
@@ -419,7 +427,7 @@
       "profile": "https://lichess.org/@/prokurorpro"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "username": "mandresy15",
       "games": 660,
       "rating": 1772,
@@ -427,7 +435,7 @@
       "profile": "https://lichess.org/@/mandresy15"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "username": "whatstheline",
       "games": 659,
       "rating": 1743,
@@ -435,20 +443,12 @@
       "profile": "https://lichess.org/@/whatstheline"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "username": "kubsen67",
       "games": 658,
       "rating": 1667,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/kubsen67"
-    },
-    {
-      "rank": 56,
-      "username": "mantsia14",
-      "games": 658,
-      "rating": 2257,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/mantsia14"
     },
     {
       "rank": 57,
@@ -4804,14 +4804,6 @@
     },
     {
       "rank": 601,
-      "username": "romerulus",
-      "games": 380,
-      "rating": 2161,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/romerulus"
-    },
-    {
-      "rank": 602,
       "username": "yankeedodson",
       "games": 380,
       "rating": 2144,
@@ -4819,7 +4811,7 @@
       "profile": "https://lichess.org/@/yankeedodson"
     },
     {
-      "rank": 603,
+      "rank": 602,
       "username": "elon_musck",
       "games": 379,
       "rating": 1764,
@@ -4827,7 +4819,7 @@
       "profile": "https://lichess.org/@/elon_musck"
     },
     {
-      "rank": 604,
+      "rank": 603,
       "username": "ogken",
       "games": 379,
       "rating": 1600,
@@ -4835,12 +4827,20 @@
       "profile": "https://lichess.org/@/ogken"
     },
     {
-      "rank": 605,
+      "rank": 604,
       "username": "oltas",
       "games": 379,
       "rating": 1702,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/oltas"
+    },
+    {
+      "rank": 605,
+      "username": "romerulus",
+      "games": 379,
+      "rating": 2161,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/romerulus"
     },
     {
       "rank": 606,
