@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:36:24.405037+00:00",
+  "updated_at": "2026-12-10T11:47:45.335868+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -28,6 +28,14 @@
     },
     {
       "rank": 4,
+      "username": "vitalov",
+      "games": 969,
+      "rating": 1803,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/vitalov"
+    },
+    {
+      "rank": 5,
       "username": "german11",
       "games": 968,
       "rating": 1106,
@@ -35,7 +43,7 @@
       "profile": "https://lichess.org/@/german11"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "username": "godlike35",
       "games": 962,
       "rating": 1254,
@@ -43,7 +51,7 @@
       "profile": "https://lichess.org/@/godlike35"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "username": "mosed1",
       "games": 954,
       "rating": 2133,
@@ -51,20 +59,12 @@
       "profile": "https://lichess.org/@/mosed1"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "username": "igp_sasambo",
       "games": 944,
       "rating": 1936,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/igp_sasambo"
-    },
-    {
-      "rank": 8,
-      "username": "vitalov",
-      "games": 914,
-      "rating": 1803,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/vitalov"
     },
     {
       "rank": 9,
