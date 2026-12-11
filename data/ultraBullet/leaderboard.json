@@ -13478,6 +13478,7 @@
     "dynamitechezz": 0,
     "dynaonchess": 219,
     "dynastia": 8,
+    "dynastychess": 0,
     "dynmo_awesome": 0,
     "dyno_racer_01": 39,
     "dynx11": 0,
@@ -47701,6 +47702,7 @@
     "vincent6667": 0,
     "vincent98b": 0,
     "vincent_kubw": 2,
+    "vincent_van_gogh": 0,
     "vincentkeymar_1999": 15,
     "vincentricardoedvin": 14,
     "vincentsknb": 0,
@@ -64136,6 +64138,7 @@
     "dynamitechezz": "2026-12-07T00:11:52.642868+00:00",
     "dynaonchess": "2026-12-10T01:38:33.320105+00:00",
     "dynastia": "2026-12-08T00:51:56.523681+00:00",
+    "dynastychess": "2026-12-11T02:03:28.224866+00:00",
     "dynmo_awesome": "2026-12-09T22:35:22.376668+00:00",
     "dyno_racer_01": "2026-12-08T07:18:42.099654+00:00",
     "dynx11": "2026-12-07T12:04:01.692285+00:00",
@@ -76192,7 +76195,7 @@
     "lamlll": "2026-12-09T09:22:59.296540+00:00",
     "lamoleguines": "2026-12-10T14:04:24.832756+00:00",
     "lamp88": "2026-12-08T02:44:28.040967+00:00",
-    "lampac09": "2026-12-10T03:15:41.580358+00:00",
+    "lampac09": "2026-12-11T02:03:30.300492+00:00",
     "lampchloemya": "2026-12-10T11:41:41.918886+00:00",
     "lampreysea": "2026-12-09T04:06:04.691982+00:00",
     "lampts0": "2026-12-10T18:54:00.371482+00:00",
@@ -98359,6 +98362,7 @@
     "vincent6667": "2026-12-06T23:36:31.952275+00:00",
     "vincent98b": "2026-12-09T01:23:34.182068+00:00",
     "vincent_kubw": "2026-12-09T16:06:00.937487+00:00",
+    "vincent_van_gogh": "2026-12-11T02:03:33.301025+00:00",
     "vincentkeymar_1999": "2026-12-10T09:18:52.869036+00:00",
     "vincentricardoedvin": "2026-12-07T18:41:45.885807+00:00",
     "vincentsknb": "2026-12-09T09:28:49.345423+00:00",
@@ -506563,7 +506567,23 @@
       "rating": 1273,
       "source": "Lobby-Crawl",
       "username": "werka98765"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/dynastychess",
+      "rank": 50657,
+      "rating": 1573,
+      "source": "Lobby-Crawl",
+      "username": "dynastychess"
+    },
+    {
+      "games": 0,
+      "profile": "https://lichess.org/@/vincent_van_gogh",
+      "rank": 50658,
+      "rating": 1743,
+      "source": "Lobby-Crawl",
+      "username": "vincent_van_gogh"
     }
   ],
-  "updated_at": "2026-12-11T02:03:10.312435+00:00"
+  "updated_at": "2026-12-11T02:03:33.877981+00:00"
 }
