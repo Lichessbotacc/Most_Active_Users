@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:16:59.810672+00:00",
+  "updated_at": "2026-12-14T15:27:17.977185+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -228,14 +228,6 @@
     },
     {
       "rank": 29,
-      "username": "vertel",
-      "games": 1075,
-      "rating": 2057,
-      "source": "Turnier",
-      "profile": "https://lichess.org/@/vertel"
-    },
-    {
-      "rank": 30,
       "username": "casualchess420",
       "games": 1067,
       "rating": 2013,
@@ -243,12 +235,20 @@
       "profile": "https://lichess.org/@/casualchess420"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "username": "myfavtrajectory",
       "games": 1066,
       "rating": 2208,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/myfavtrajectory"
+    },
+    {
+      "rank": 31,
+      "username": "vertel",
+      "games": 1058,
+      "rating": 2057,
+      "source": "Turnier",
+      "profile": "https://lichess.org/@/vertel"
     },
     {
       "rank": 32,
@@ -573,7 +573,7 @@
     {
       "rank": 72,
       "username": "pruki",
-      "games": 698,
+      "games": 702,
       "rating": 1587,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/pruki"
