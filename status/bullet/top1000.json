@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:19:53.901142+00:00",
+  "updated_at": "2026-12-16T12:29:56.300581+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -236,14 +236,6 @@
     },
     {
       "rank": 30,
-      "username": "mortmann",
-      "games": 1478,
-      "rating": 1442,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/mortmann"
-    },
-    {
-      "rank": 31,
       "username": "stop-watching-pawn",
       "games": 1463,
       "rating": 1263,
@@ -251,7 +243,7 @@
       "profile": "https://lichess.org/@/stop-watching-pawn"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "username": "funchees",
       "games": 1445,
       "rating": 1658,
@@ -259,7 +251,7 @@
       "profile": "https://lichess.org/@/funchees"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "username": "jorikoen",
       "games": 1437,
       "rating": 2163,
@@ -267,7 +259,7 @@
       "profile": "https://lichess.org/@/jorikoen"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "username": "extreme_cruelty",
       "games": 1430,
       "rating": 2373,
@@ -275,7 +267,7 @@
       "profile": "https://lichess.org/@/extreme_cruelty"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "username": "al-esayi",
       "games": 1422,
       "rating": 1766,
@@ -283,7 +275,7 @@
       "profile": "https://lichess.org/@/al-esayi"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "username": "asdfgh_98",
       "games": 1411,
       "rating": 2300,
@@ -291,7 +283,7 @@
       "profile": "https://lichess.org/@/asdfgh_98"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "username": "cwyalinhos",
       "games": 1394,
       "rating": 1464,
@@ -299,7 +291,7 @@
       "profile": "https://lichess.org/@/cwyalinhos"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "username": "richardlht0",
       "games": 1388,
       "rating": 2384,
@@ -307,7 +299,7 @@
       "profile": "https://lichess.org/@/richardlht0"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "username": "kennymule",
       "games": 1367,
       "rating": 1910,
@@ -315,12 +307,20 @@
       "profile": "https://lichess.org/@/kennymule"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "username": "hana1356",
       "games": 1364,
       "rating": 1290,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/hana1356"
+    },
+    {
+      "rank": 40,
+      "username": "mortmann",
+      "games": 1358,
+      "rating": 1442,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/mortmann"
     },
     {
       "rank": 41,
