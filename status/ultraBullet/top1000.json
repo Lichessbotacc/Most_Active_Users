@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:17:40.023999+00:00",
+  "updated_at": "2026-12-16T17:28:06.579652+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -36,19 +36,19 @@
     },
     {
       "rank": 5,
+      "username": "mourninstar",
+      "games": 2064,
+      "rating": 1167,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/mourninstar"
+    },
+    {
+      "rank": 6,
       "username": "gxvwso",
       "games": 1984,
       "rating": 2084,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/gxvwso"
-    },
-    {
-      "rank": 6,
-      "username": "mourninstar",
-      "games": 1817,
-      "rating": 1167,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/mourninstar"
     },
     {
       "rank": 7,
@@ -204,14 +204,6 @@
     },
     {
       "rank": 26,
-      "username": "chessplayer10197",
-      "games": 1064,
-      "rating": 1600,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/chessplayer10197"
-    },
-    {
-      "rank": 27,
       "username": "schachgenie",
       "games": 1041,
       "rating": 1972,
@@ -219,7 +211,7 @@
       "profile": "https://lichess.org/@/schachgenie"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "username": "ashvashan",
       "games": 1029,
       "rating": 2254,
@@ -227,7 +219,7 @@
       "profile": "https://lichess.org/@/ashvashan"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "username": "kircat777",
       "games": 1007,
       "rating": 1821,
@@ -235,12 +227,20 @@
       "profile": "https://lichess.org/@/kircat777"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "username": "longpips",
       "games": 1003,
       "rating": 1837,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/longpips"
+    },
+    {
+      "rank": 30,
+      "username": "chessplayer10197",
+      "games": 1000,
+      "rating": 1600,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/chessplayer10197"
     },
     {
       "rank": 31,
@@ -1124,14 +1124,6 @@
     },
     {
       "rank": 141,
-      "username": "mirror_mirror",
-      "games": 516,
-      "rating": 1457,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/mirror_mirror"
-    },
-    {
-      "rank": 142,
       "username": "iiimanvirsinghiii",
       "games": 513,
       "rating": 2006,
@@ -1139,7 +1131,7 @@
       "profile": "https://lichess.org/@/iiimanvirsinghiii"
     },
     {
-      "rank": 143,
+      "rank": 142,
       "username": "cristianoronaldo_070",
       "games": 511,
       "rating": 2062,
@@ -1147,7 +1139,7 @@
       "profile": "https://lichess.org/@/cristianoronaldo_070"
     },
     {
-      "rank": 144,
+      "rank": 143,
       "username": "neptun13",
       "games": 510,
       "rating": 1908,
@@ -1155,7 +1147,7 @@
       "profile": "https://lichess.org/@/neptun13"
     },
     {
-      "rank": 145,
+      "rank": 144,
       "username": "playsforfun23",
       "games": 504,
       "rating": 1785,
@@ -1163,12 +1155,20 @@
       "profile": "https://lichess.org/@/playsforfun23"
     },
     {
-      "rank": 146,
+      "rank": 145,
       "username": "schach4",
       "games": 502,
       "rating": 1883,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/schach4"
+    },
+    {
+      "rank": 146,
+      "username": "mirror_mirror",
+      "games": 501,
+      "rating": 1457,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/mirror_mirror"
     },
     {
       "rank": 147,
