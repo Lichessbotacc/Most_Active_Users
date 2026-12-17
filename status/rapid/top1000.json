@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:48:31.720695+00:00",
+  "updated_at": "2026-12-17T03:59:08.859827+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -444,14 +444,6 @@
     },
     {
       "rank": 56,
-      "username": "bokhtan",
-      "games": 377,
-      "rating": 2214,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/bokhtan"
-    },
-    {
-      "rank": 57,
       "username": "mariusmat",
       "games": 376,
       "rating": 1566,
@@ -459,7 +451,7 @@
       "profile": "https://lichess.org/@/mariusmat"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "username": "lumopa_caturmitra",
       "games": 373,
       "rating": 2006,
@@ -467,7 +459,7 @@
       "profile": "https://lichess.org/@/lumopa_caturmitra"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "username": "pokerbloke22",
       "games": 373,
       "rating": 1680,
@@ -475,7 +467,7 @@
       "profile": "https://lichess.org/@/pokerbloke22"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "username": "fredtram",
       "games": 372,
       "rating": 1336,
@@ -483,12 +475,20 @@
       "profile": "https://lichess.org/@/fredtram"
     },
     {
-      "rank": 61,
+      "rank": 60,
       "username": "happy_loser50",
       "games": 371,
       "rating": 1315,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/happy_loser50"
+    },
+    {
+      "rank": 61,
+      "username": "bokhtan",
+      "games": 370,
+      "rating": 2214,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/bokhtan"
     },
     {
       "rank": 62,
