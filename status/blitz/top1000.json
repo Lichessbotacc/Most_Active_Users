@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:33:07.818161+00:00",
+  "updated_at": "2026-12-19T00:43:12.317149+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -668,6 +668,14 @@
     },
     {
       "rank": 84,
+      "username": "wosomi",
+      "games": 652,
+      "rating": 1835,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/wosomi"
+    },
+    {
+      "rank": 85,
       "username": "ali1396520",
       "games": 651,
       "rating": 1985,
@@ -675,7 +683,7 @@
       "profile": "https://lichess.org/@/ali1396520"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "username": "elahekhanmohammad",
       "games": 650,
       "rating": 1708,
@@ -683,20 +691,12 @@
       "profile": "https://lichess.org/@/elahekhanmohammad"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "username": "kulmarv1026",
       "games": 650,
       "rating": 2180,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/kulmarv1026"
-    },
-    {
-      "rank": 87,
-      "username": "mikailtal1234",
-      "games": 648,
-      "rating": 2202,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/mikailtal1234"
     },
     {
       "rank": 88,
@@ -7964,14 +7964,6 @@
     },
     {
       "rank": 996,
-      "username": "wosomi",
-      "games": 375,
-      "rating": 1835,
-      "source": "Lobby-Crawl",
-      "profile": "https://lichess.org/@/wosomi"
-    },
-    {
-      "rank": 997,
       "username": "youbigdonk",
       "games": 375,
       "rating": 1768,
@@ -7979,7 +7971,7 @@
       "profile": "https://lichess.org/@/youbigdonk"
     },
     {
-      "rank": 998,
+      "rank": 997,
       "username": "aliabredz",
       "games": 374,
       "rating": 1405,
@@ -7987,7 +7979,7 @@
       "profile": "https://lichess.org/@/aliabredz"
     },
     {
-      "rank": 999,
+      "rank": 998,
       "username": "choluteca",
       "games": 374,
       "rating": 1744,
@@ -7995,12 +7987,20 @@
       "profile": "https://lichess.org/@/choluteca"
     },
     {
-      "rank": 1000,
+      "rank": 999,
       "username": "cristianriv",
       "games": 374,
       "rating": 2011,
       "source": "Lobby-Crawl",
       "profile": "https://lichess.org/@/cristianriv"
+    },
+    {
+      "rank": 1000,
+      "username": "gaby1961",
+      "games": 374,
+      "rating": 1555,
+      "source": "Lobby-Crawl",
+      "profile": "https://lichess.org/@/gaby1961"
     }
   ]
 }
